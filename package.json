@@ -1,0 +1,24 @@
+{
+  "name": "hono-effect",
+  "scripts": {
+    "dev": "bun run --hot src/index.ts"
+  },
+  "dependencies": {
+    "@effect/platform": "^0.94.2",
+    "@effect/platform-bun": "^0.87.1",
+    "@effect/schema": "^0.75.5",
+    "@effect/sql-pg": "^0.50.1",
+    "@hono/effect-validator": "^1.2.0",
+    "@hono/swagger-ui": "^0.5.3",
+    "drizzle-orm": "^1.0.0-beta.13-f728631",
+    "effect": "^3.19.15",
+    "hono": "^4.11.7",
+    "pg": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/pg": "^8.16.0",
+    "drizzle-kit": "^1.0.0-beta.13-f728631",
+    "typescript": "^5.9.3"
+  }
+}
